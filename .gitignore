@@ -1,0 +1,11 @@
+# Patch binaries, logs, backups, secrets: never commit
+*.exe
+*.msp
+*.cab
+*.log
+*.bak
+*.snk
+*.pfx
+*password*
+Thumbs.db
+.DS_Store
